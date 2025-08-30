@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.pokemon {
+  color: #2a74c0;
+}
+
+.showme {
+  background-color: #f0f0f0;
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
